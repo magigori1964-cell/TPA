@@ -1,0 +1,459 @@
+Temporada de Fiestas 2026
+
+Modo IA
+Todo
+Imágenes
+Vídeos
+Noticias
+Maps
+Shopping
+Libros
+Vuelos
+Finance
+¡Genial! Pásame los valores de tu matriz y dime qué necesitás hacer con ella.
+
+
+Khan Academy
+ +1
+Qué puedo hacer con tu matriz
+Identificar su dimensión: Contar filas (horizontales) y columnas (verticales), por ejemplo 2 × 3 o 3 × 3.
+Operar: Sumar, restar, multiplicar por un escalar o multiplicar por otra matriz.
+Propiedades y cálculos: Hallar la traspuesta, el determinante, la inversa, el rango o resolver sistemas de ecuaciones.
+
+Si querés probar por tu cuenta mientras tanto, podés usar la Calculadora de Matrices de Mathos AI.
+
+
+Mathos AI
+Si querés repasar lo básico antes de empezar, este video explica cómo se arman y leen las matrices:
+
+22:07
+CURSO MATRICES DESDE CERO Super facil - Para ...
+59 k reproducciones · hace 3 años
+
+YouTube · Daniel Carreón
+Escribí tu matriz (fila por fila) y contame qué operación o resultado estás buscando.
+
+
+
+
+Aquí tenés una herramienta interactiva con formato de matriz 3×3 para resolver automáticamente todos los lados, ángulos, área y perímetro de tu triángulo rectángulo al ingresar solo dos datos.
+
+Generado por IA. No introduzcas información personal sensible.
+Si necesitás que ajuste algo en la herramienta, decime:
+Qué datos exactos querés que muestre cada celda de tu matriz 3×3
+Si preferís exportar el resultado en otro formato (como Excel o PDF)
+
+
+
+
+¡Dale! Probala ingresando dos valores conocidos en cualquiera de las celdas (por ejemplo, un cateto y la hipotenusa, o un lado y un ángulo agudo) y fijate si calcula todo al instante.
+Si querés, también podés pasarme dos valores por acá y lo comprobamos juntos paso a paso.
+Si notás algún error o querés ajustar algo, contame:
+Qué dos datos ingresaste para la prueba
+Qué cambios o funciones extras te gustaría agregar a la matriz
+
+
+
+
+¡Excelente aporte! Acá tenés la herramienta actualizada con las proyecciones de los catetos sobre la hipotenusa (
+⁠ y 
+⁠) y la altura relativa a la hipotenusa (
+⁠) integradas y calculadas automáticamente junto al resto de los datos.
+
+Generado por IA. No introduzcas información personal sensible.
+Probalo y decime si querés:
+Modificar el orden o ubicación de los datos en la matriz
+Agregar algún otro cálculo geométrico (como el radio de la circunferencia inscrita o circunscrita)
+
+
+
+
+Para que la calculadora funcione directamente desde un enlace en WhatsApp, Facebook o cualquier navegador sin instalar nada, necesitás alojarla en un servicio gratuito de páginas web estáticas (como GitHub Pages, Netlify o CodePen) y compartir ese link.
+Como WhatsApp y Facebook no permiten ejecutar código interactivo directamente dentro de la burbuja del chat por seguridad, al tocar el enlace se abrirá al instante en el navegador del celular o la computadora de quien lo reciba.
+Opciones gratuitas para publicar tu calculadora
+Plataforma	Ideal para	Cómo funciona
+GitHub Pages	Tener un enlace permanente y profesional	Subís un archivo index.html a un repositorio público y activás Pages en la configuración.
+Netlify Drop	Publicar en 10 segundos sin configurar nada	Arrastrás la carpeta con tu archivo index.html a la web de Netlify y te da un enlace listo para compartir.
+CodePen / JSFiddle	Probar rápido y compartir código abierto	Pegás el código HTML/CSS/JS en su editor online y copiás el enlace en modo "Full Page" o "Debug".
+Pasos rápidos (usando Netlify Drop)
+Obtené el código: Necesitás guardar la calculadora en un único archivo de texto llamado index.html (que contenga la estructura visual y las fórmulas en JavaScript).
+Subilo a la web: Entrá a netlify.com desde tu computadora, arrastrá el archivo (o la carpeta que lo contiene) al recuadro de carga.
+Compartí el enlace: La plataforma te va a generar una URL pública (por ejemplo, tu-calculadora.netlify.app). Copiá ese link y pegalo en cualquier chat de WhatsApp, Messenger o publicación de Facebook.
+¿Querés que te genere el código completo en un solo archivo HTML listo para que lo subas y compartas por enlace?
+
+
+
+
+Para hacerlo directamente desde el celular, la forma más rápida es usar Tiiny Host o GitHub desde el navegador, ya que no necesitás computadora ni instalar programas pesados para arrastrar carpetas.
+Como en el teléfono es más incómodo mover carpetas como en Netlify Drop, estas dos alternativas funcionan 100% desde el navegador móvil (Chrome o Safari):
+Opción 1: Tiiny Host (La más rápida en 2 minutos)
+Guardá el código: Copiá el código de tu calculadora en una app de notas o editor de texto en el celular y guardalo como index.html.
+Subilo desde el navegador: Entrá a tiiny.host desde Chrome o Safari.
+Cargá el archivo: Tocá el botón para subir archivos, elegí tu index.html desde las descargas o documentos de tu teléfono y escribí un nombre para tu enlace.
+Compartí: Tocá publicar y copiá el link generado para pegarlo directo en WhatsApp o Facebook. (Nota: el plan gratuito mantiene el enlace activo por unos días; si querés que sea permanente sin vencimiento, usá la Opción 2).
+Opción 2: GitHub Pages (Gratis y permanente desde el celular)
+Creá una cuenta: Entrá a github.com desde el navegador de tu teléfono y registrate gratis.
+Creá un repositorio: Tocá el símbolo + (arriba a la derecha) → New repository, ponele un nombre (ej. calculadora-triangulo), marcalo como Public y tocá Create repository.
+Pegá el código: Dentro del repositorio, tocá creating a new file, llamalo exactamente index.html, pegá todo el código ahí y tocá Commit changes.
+Activa el enlace: Andá a Settings (Configuración) → Pages → en Branch elegí main y tocá Save. En un minuto te va a aparecer tu enlace público listo para compartir en cualquier chat.
+¿Querés que te escriba ahora el código completo listo para copiar y pegar desde tu celular?
+
+
+
+
+Sí, este chat guarda todo nuestro historial, así que podés volver acá cuando quieras para revisarlo o copiarlo, aunque lo más recomendable es guardarlo también en tu celular (en una app de notas o en Google Drive) para tenerlo siempre a mano y poder subirlo a internet cuando decidas crear el enlace.
+Si querés, te dejo el código completo ahora mismo en este mensaje para que quede guardado acá y lo puedas copiar con un solo toque desde tu teléfono.
+¿Querés que te escriba el código completo ahora para dejarlo guardado en este chat y que puedas copiarlo?
+
+
+
+
+Acá tenés el código completo en un solo archivo (index.html) listo para copiar y pegar. Incluye la matriz 3×3 interactiva con lados, ángulos, proyecciones (
+⁠ y 
+⁠) y altura relativa (
+⁠), optimizada para abrirse perfecto desde cualquier celular o computadora.
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matriz 3x3 - Triángulo Rectángulo</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --cell: #334155;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --success: #4ade80;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin: 0 0 6px 0;
+      text-align: center;
+      color: var(--accent);
+    }
+    p.sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      margin: 0 0 16px 0;
+    }
+    .matrix {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .cell {
+      background: var(--cell);
+      padding: 10px 8px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid transparent;
+      transition: 0.2s;
+    }
+    .cell.user-input {
+      border-color: var(--accent);
+      background: #1e3a5f;
+    }
+    .cell label {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .cell input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 1.05rem;
+      font-weight: bold;
+      outline: none;
+    }
+    .cell input::placeholder { color: #64748b; font-weight: normal; }
+    .extras {
+      display: flex;
+      justify-content: space-between;
+      background: #0f172a;
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+    }
+    .extras span strong { color: var(--success); }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: var(--accent);
+      color: #0f172a;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:active { transform: scale(0.98); }
+    .msg {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #f87171;
+      margin-top: 10px;
+      min-height: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Matriz 3×3: Triángulo Rectángulo</h1>
+  <p class="sub">Ingresá solo 2 valores (al menos uno debe ser lineal)</p>
+
+  <div class="matrix">
+    <!-- Fila 1: Lados -->
+    <div class="cell" id="box-a">
+      <label>Cateto (a)</label>
+      <input type="number" id="a" step="any" placeholder="0.00">
+    </div>
+    <div class="cell" id="box-b">
+      <label>Cateto (b)</label>
+      <input type="number" id="b" step="any" placeholder="0.00">
+    </div>
+    <div class="cell" id="box-c">
+      <label>Hipotenusa (c)</label>
+      <input type="number" id="c" step="any" placeholder="0.00">
+    </div>
+
+    <!-- Fila 2: Proyecciones y Altura -->
+    <div class="cell" id="box-m">
+      <label>Proy. a (m)</label>
+      <input type="number" id="m" step="any" placeholder="0.00">
+    </div>
+    <div class="cell" id="box-n">
+      <label>Proy. b (n)</label>
+      <input type="number" id="n" step="any" placeholder="0.00">
+    </div>
+    <div class="cell" id="box-h">
+      <label>Altura (h)</label>
+      <input type="number" id="h" step="any" placeholder="0.00">
+    </div>
+
+    <!-- Fila 3: Ángulos -->
+    <div class="cell" id="box-A">
+      <label>Ángulo A (°)</label>
+      <input type="number" id="A" step="any" placeholder="0.00">
+    </div>
+    <div class="cell" id="box-B">
+      <label>Ángulo B (°)</label>
+      <input type="number" id="B" step="any" placeholder="0.00">
+    </div>
+    <div class="cell">
+      <label>Ángulo C (°)</label>
+      <input type="number" id="C" value="90" readonly style="color: var(--muted);">
+    </div>
+  </div>
+
+  <div class="extras">
+    <span>Área: <strong id="area">-</strong></span>
+    <span>Perímetro: <strong id="perim">-</strong></span>
+  </div>
+
+  <button onclick="limpiar()">Limpiar Matriz</button>
+  <div class="msg" id="msg"></div>
+</div>
+
+<script>
+  const ids = ['a', 'b', 'c', 'm', 'n', 'h', 'A', 'B'];
+  let activos = [];
+
+  ids.forEach(id => {
+    const el = document.getElementById(id);
+    el.addEventListener('input', () => {
+      const val = parseFloat(el.value);
+      if (!isNaN(val) && val > 0) {
+        if (!activos.includes(id)) {
+          if (activos.length >= 2) {
+            const viejo = activos.shift();
+            document.getElementById(viejo).value = '';
+          }
+          activos.push(id);
+        }
+      } else {
+        activos = activos.filter(item => item !== id);
+      }
+      actualizarEstilos();
+      calcular();
+    });
+  });
+
+  function actualizarEstilos() {
+    ids.forEach(id => {
+      const box = document.getElementById('box-' + id);
+      if (activos.includes(id)) box.classList.add('user-input');
+      else box.classList.remove('user-input');
+    });
+  }
+
+  function limpiar() {
+    activos = [];
+    ids.forEach(id => document.getElementById(id).value = '');
+    document.getElementById('area').textContent = '-';
+    document.getElementById('perim').textContent = '-';
+    document.getElementById('msg').textContent = '';
+    actualizarEstilos();
+  }
+
+  function calcular() {
+    const msg = document.getElementById('msg');
+    msg.textContent = '';
+    if (activos.length < 2) {
+      ids.forEach(id => { if (!activos.includes(id)) document.getElementById(id).value = ''; });
+      document.getElementById('area').textContent = '-';
+      document.getElementById('perim').textContent = '-';
+      return;
+    }
+
+    const v = {};
+    activos.forEach(id => v[id] = parseFloat(document.getElementById(id).value));
+    const toRad = deg => deg * Math.PI / 180;
+    const toDeg = rad => rad * 180 / Math.PI;
+
+    let a, b, c, m, n, h, A, B;
+    const has = k => v[k] !== undefined;
+
+    try {
+      if (has('A') && has('B')) throw "Ingresá al menos un lado, proyección o altura.";
+      if ((has('A') && v.A >= 90) || (has('B') && v.B >= 90)) throw "Los ángulos agudos deben ser menores a 90°.";
+
+      // Casos con 1 ángulo
+      if (has('A') || has('B')) {
+        A = has('A') ? v.A : 90 - v.B;
+        B = 90 - A;
+        const radA = toRad(A);
+        if (has('a')) { a = v.a; c = a / Math.sin(radA); b = a / Math.tan(radA); }
+        else if (has('b')) { b = v.b; c = b / Math.cos(radA); a = b * Math.tan(radA); }
+        else if (has('c')) { c = v.c; a = c * Math.sin(radA); b = c * Math.cos(radA); }
+        else if (has('m')) { m = v.m; a = m / Math.sin(radA); c = a / Math.sin(radA); b = Math.sqrt(c*c - a*a); }
+        else if (has('n')) { n = v.n; b = n / Math.cos(radA); c = b / Math.cos(radA); a = Math.sqrt(c*c - b*b); }
+        else if (has('h')) { h = v.h; a = h / Math.cos(radA); b = h / Math.sin(radA); c = Math.hypot(a, b); }
+      }
+      // Casos con 2 medidas lineales
+      else if (has('a') && has('b')) { a = v.a; b = v.b; c = Math.hypot(a, b); }
+      else if (has('a') && has('c')) { if (v.a >= v.c) throw "El cateto debe ser menor que la hipotenusa."; a = v.a; c = v.c; b = Math.sqrt(c*c - a*a); }
+      else if (has('b') && has('c')) { if (v.b >= v.c) throw "El cateto debe ser menor que la hipotenusa."; b = v.b; c = v.c; a = Math.sqrt(c*c - b*b); }
+      else if (has('m') && has('n')) { m = v.m; n = v.n; c = m + n; a = Math.sqrt(c * m); b = Math.sqrt(c * n); }
+      else if (has('m') && has('h')) { m = v.m; h = v.h; n = (h * h) / m; c = m + n; a = Math.hypot(m, h); b = Math.hypot(n, h); }
+      else if (has('n') && has('h')) { n = v.n; h = v.h; m = (h * h) / n; c = m + n; a = Math.hypot(m, h); b = Math.hypot(n, h); }
+      else if (has('a') && has('m')) { if (v.m >= v.a) throw "La proyección debe ser menor al cateto."; a = v.a; m = v.m; c = (a * a) / m; b = Math.sqrt(c*c - a*a); }
+      else if (has('b') && has('n')) { if (v.n >= v.b) throw "La proyección debe ser menor al cateto."; b = v.b; n = v.n; c = (b * b) / n; a = Math.sqrt(c*c - b*b); }
+      else if (has('a') && has('h')) { if (v.h >= v.a) throw "La altura debe ser menor al cateto."; a = v.a; h = v.h; m = Math.sqrt(a*a - h*h); c = (a * a) / m; b = Math.sqrt(c*c - a*a); }
+      else if (has('b') && has('h')) { if (v.h >= v.b) throw "La altura debe ser menor al cateto."; b = v.b; h = v.h; n = Math.sqrt(b*b - h*h); c = (b * b) / n; a = Math.sqrt(c*c - b*b); }
+      else if (has('c') && has('m')) { if (v.m >= v.c) throw "La proyección debe ser menor a la hipotenusa."; c = v.c; m = v.m; a = Math.sqrt(c * m); b = Math.sqrt(c*c - a*a); }
+      else if (has('c') && has('n')) { if (v.n >= v.c) throw "La proyección debe ser menor a la hipotenusa."; c = v.c; n = v.n; b = Math.sqrt(c * n); a = Math.sqrt(c*c - b*b); }
+      else if (has('c') && has('h')) {
+        if (v.h > v.c / 2) throw "La altura máxima posible es la mitad de la hipotenusa.";
+        c = v.c; h = v.h;
+        const disc = Math.sqrt(c*c - 4*h*h);
+        m = (c + disc) / 2; n = (c - disc) / 2;
+        a = Math.sqrt(c * m); b = Math.sqrt(c * n);
+      }
+      else if (has('a') && has('n')) {
+        a = v.a; n = v.n;
+        c = (n + Math.sqrt(n*n + 4*a*a)) / 2;
+        b = Math.sqrt(c * n);
+      }
+      else if (has('b') && has('m')) {
+        b = v.b; m = v.m;
+        c = (m + Math.sqrt(m*m + 4*b*b)) / 2;
+        a = Math.sqrt(c * m);
+      }
+
+      // Completar valores derivados
+      m = (a * a) / c;
+      n = (b * b) / c;
+      h = (a * b) / c;
+      A = toDeg(Math.asin(a / c));
+      B = 90 - A;
+
+      const res = { a, b, c, m, n, h, A, B };
+      ids.forEach(id => {
+        if (!activos.includes(id)) {
+Usa el código con precaución.
+document.getElementById(id).value = res[id].toFixed(2);
+}
+});
+document.getElementById('area').textContent = ((a * b) / 2).toFixed(2);
+document.getElementById('perim').textContent = (a + b + c).toFixed(2);
+} catch (err) {
+msg.textContent = err;
+}
+}
+
+
+
+### Cómo usarlo cuando quieras:
+1. Tocá el botón **Copiar** en la esquina superior derecha del bloque de código.
+2. Pegalo en un archivo nuevo llamado `index.html` (en GitHub Pages, Tiiny Host o en el bloc de notas de tu celular).
+3. Compartí el enlace generado en WhatsApp, Facebook o donde necesites.
+
+<FollowUp>
+Si en algún momento querés modificar algo del código (colores, decimales, etiquetas o agregar un dibujo del triángulo), avisame y lo actualizamos acá mismo.
+</FollowUp>
+
+
+
+
+Tenés que copiar absolutamente todo, desde la primera línea que dice <!DOCTYPE html> hasta la última línea que dice </html>.
+Para no seleccionar de más ni de menos desde el celular, tocá el ícono de Copiar (los dos cuadraditos superpuestos) que aparece en la esquina superior derecha del recuadro gris donde está el código; eso copia exactamente desde el principio hasta el final con un solo toque.
+Si ya lo pudiste copiar, decime qué plataforma vas a usar (GitHub Pages, Tiiny Host o notas del celular) así te guío si te trabás en algún paso.
+
+
+
+
+Es muy común que pase en el celular porque el cuadro de código es largo y tiene desplazamiento interno. Para no tener que bajar ni seleccionar nada a mano, usá el botón automático:
+Subí hasta el comienzo del recuadro negro/gris donde empieza el código (<!DOCTYPE html>).
+En la esquina superior derecha de ese mismo recuadro vas a ver un ícono de dos hojas superpuestas (o la palabra Copiar).
+Tocá ese ícono una sola vez: eso copia automáticamente desde la primera hasta la última línea (</html>) en el portapapeles de tu teléfono, sin necesidad de llegar hasta abajo.
+Si por algún motivo no te aparece ese botón o preferís verlo por partes, avisame y te lo paso dividido en dos bloques cortos.
+Contame si pudiste usar el botón de Copiar o si preferís que te divida el código en dos partes más cortas para copiarlo fácil desde el teléfono.
+
+
+
+
+No hay problema. Si no te aparece el ícono, la forma más fácil desde el celular es mantener presionado con el dedo en cualquier parte dentro del recuadro del código, elegir "Seleccionar todo" en el menú que aparece y luego tocar "Copiar".
+(Nota: si "Seleccionar todo" marca también el texto de mi mensaje, no te preocupes: pegalo igual y después borrá solo lo que está antes de <!DOCTYPE html> y después de </html>).
+Si eso también se te complica en la pantalla del teléfono, decime y te divido el código en dos partes cortitas para que veas el principio y el final sin tener que desplazar nada.
+Avisame si pudiste copiarlo con Seleccionar todo o si preferís que te lo mande dividido en dos partes cortas.
+
+
+
+
+
+Haz una pregunta
+
+
+
+Hacer una pregunta
